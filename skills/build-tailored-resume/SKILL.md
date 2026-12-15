@@ -2,7 +2,7 @@
 name: build-tailored-resume
 description: "기존 이력서를 특정 채용 공고에 맞춰 수정할 때 사용한다. 트리거: '공고에 맞춰 이력서 수정', '이력서 맞춤화', '이 JD에 맞게 이력서', '회사별 이력서', 'tailor my resume', 'customize resume for JD', 'build a targeted resume', 'resume for [company]', 또는 지원자 경력을 채용 공고에 맞추려는 모든 요청. 마스터 이력서와 채용 공고를 함께 줄 때도 트리거된다. 사용자 본인의 이력서 파일(resume.html, 마크다운 등)을 대상으로 하고, 수정안을 제안해 승인을 받는다. 일반적인 이력서 조언이나 자기소개서에는 쓰지 않는다."
 argument-hint: "[선택: 이력서 파일 경로]"
-allowed-tools: Read Edit Glob Grep WebSearch WebFetch
+allowed-tools: Read Glob Grep
 license: MIT
 ---
 
@@ -17,7 +17,7 @@ Word 렌더러, JSON 스키마 단계, 키워드 개수 게이트는 쓰지 않�
 
 ## 우선순위
 
-작업 디렉터리의 프로젝트 지침(AGENTS.md / CLAUDE.md)이 이 스킬보다 우선한다. 지침이 콘텐츠 규칙(수치 표기,
+작업 디렉터리의 프로젝트 지침 문서이 이 스킬보다 우선한다. 지침이 콘텐츠 규칙(수치 표기,
 금지 표현, 확인된 사실, 같은 내용을 맞춰 둬야 하는 다른 문서)을 정해 두었으면, 아래 기본값과 다른 곳에서는 그
 규칙을 쓴다.
 
